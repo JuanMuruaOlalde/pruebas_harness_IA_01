@@ -217,3 +217,6 @@ Una muestra:
 ```
 ```
 
+> Para más información mirar la documentación: [Extender Claude con skills](https://code.claude.com/docs/es/skills)
+
+
