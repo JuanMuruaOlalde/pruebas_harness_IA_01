@@ -197,7 +197,7 @@ No modifiques el código. Solo sugiere mejoras.
 
 ## Directrices reutilizables: skills
 
-Las habilidades (`skills`) son aquellas directrices útiles para un trabajo concreto y que se suelen utilizar desde distintos entornos en distintos momentos.
+Las habilidades (`skills`) son directrices detalladas para realizar un trabajo concreto bien definido. Se suelen utilizar (invocar) desde distintos entornos en distintos momentos, cada vez que se necesite realizar ese trabajo concreto.
 
 Las habilidades se escriben igual que cualquier otra directriz o prompt: en lenguaje natural.
 
@@ -206,9 +206,13 @@ Con algunas peculiaridades:
 - Ese archivo .md llevar una cabecera con cierta información estructurada (`frontmatter YAML`), información tal como: **description**, etc.
 - La carpeta ha de ser subcarpeta de una cierta carpeta dentro del repositorio: `~/.claude/skills/`
 
-El nombre de la carpeta será el nombre de la habilidad. Para invocarla manualmente, basta con escribir */nombredelahabilidad*; dentro de cualquier sesión, bien nosotros mismos o bien algún agente que decida (infiera) que le puede ser útil.
+> Para más información mirar la documentación: [https://code.claude.com/docs/es/skills](https://code.claude.com/docs/es/skills)
 
-El hecho de que una habilidad se defina en una carpeta es porque, para realizar ciertas tareas descritas en su definición (archivo `SKILL.md`), puede incluir más elementos:
+El nombre de la carpeta será el nombre de la habilidad. Para invocarla, basta con escribir */nombredelahabilidad*; dentro de cualquier sesión, en cualquier momento. Las podemos invocar:
+- o bien nosotros mismos manualmente,
+- o bien algún agente que decida (infiera) que le puede ser útil para lo que esté haciendo (aquí entra en juego el campo `description`).
+
+El hecho de que una habilidad se defina en una carpeta es porque, para realizar ciertas tareas descritas en su definición (archivo `SKILL.md`), puede necesitar utilizar más elementos:
 - subcarpeta `scripts`: conteniendo código ejecutable que la IA puede utilizar.
 - subcarpeta `assets`:  conteniendo recursos, tales como plantillas, que la IA puede utilizar.
 - subcarpeta `references`: conteniendo documentación relevante para enriquecer el contexto de la IA. 
