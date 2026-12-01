@@ -1,5 +1,7 @@
 # Arneses (harness) para guiar el trabajo de IAs agénticas
 
+> nota: En la rama `main` está solo el esqueleto inicial con la configuración. Pasar a la rama `pruebas_con_el_bucle_automatico` para ver una muestra del trabajo realizado por los agentes IA.
+
 ## Introducción general
 
 En los últimos tiempos, los modelos de IA están llegando a niveles que permiten trabajar con ellos de forma colaborativa. Personas humanas y agentes IA están comenzando a trabajar "codo con codo", formando un "equipo" de trabajo.
